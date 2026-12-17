@@ -1,0 +1,6 @@
+{
+  "name": "NEXBAZAAR",
+  "description": "Premium Amazon + OLX inspired professional marketplace for Property, Products, Construction, Services and Digital Services with Hindi and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
